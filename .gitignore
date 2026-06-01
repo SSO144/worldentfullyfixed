@@ -1,0 +1,9 @@
+# Replit internals — never deploy these
+.agents/
+.local/
+.cache/
+.pythonlibs/
+attached_assets/
+
+# Misc
+*.zip
